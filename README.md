@@ -36,6 +36,7 @@ These are projects and lists of projects you can contribue to.
 - [The Sourdough Framework](https://github.com/hendricius/the-sourdough-framework): An opportunity to share your bread / sourdough recipes!
 - [swag-for-dev](https://github.com/swapagarwal/swag-for-dev): 😎👕🧦 A list of swag opportunities for developers.
 - [The Turing Way](https://github.com/alan-turing-institute/the-turing-way): A series of open source guides about data science and AI. Contributors can add to new and ongoing chapters, work on translation efforts, contribute to infrastructure maintenance work within the project, and more.
+- [untranslated](https://cokeroach.github.io/untranslated/): Pick your language and see which popular Open Source projects are not fully translated into it. Some need only a few more sentences. Each one links to its translation files and contribution guide, and [three steps](https://cokeroach.github.io/untranslated/#steps) explain how to start.
 
 ## The resources
 
