@@ -24,6 +24,7 @@ These are projects and lists of projects you can contribue to.
 - [Data Science Notes](https://github.com/wyattowalsh/data-science-notes): Share notes across topics in data science such as mathematics, visualization, and modeling!
 - [DevJoke](https://github.com/shrutikapoor08/devjoke): #DevJoke. Submit a PR if you know a good dev joke.
 - [Godot Engine](https://godotengine.org/): 2D and 3D cross-platform game engine. Help with [translating the engine and documentation](https://godotengine.org/article/godots-documentation-now-open-translation) or in [lots of other ways](https://contributing.godotengine.org/en/latest/organization/how_to_contribute.html).
+- [HealthVietnam](https://github.com/healthvietnam/healthvietnam.com/blob/main/CONTRIBUTING.md): Multilingual open-documentation health hub supporting 8 live languages (`vi`, `en`, `zh`, `th`, `id`, `lo`, `km`, `my`) and a 15-language directory. Non-programmers can review natural phrasing and translations, suggest new health topics or FAQs, and report broken links.
 - [Kantoniko](https://github.com/kantoniko/): The corner of Ladino on the Internet. You can contribute voice recordings, words and sentences in Ladino, and translations.
 - [LanguageTool](https://github.com/languagetool-org/languagetool): [LanguageTool](https://community.languagetool.org/) is an Open Source proofreading tool.
 - [LaTeX Gboard Dictionary](https://github.com/DenverCoder1/LaTeX-Gboard-Dictionary/issues/5): ⌨ Add shortcuts to a Gboard dictionary to allow Unicode to be typed with simple shortcuts on Android ⚡.
