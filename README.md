@@ -28,6 +28,7 @@ These are projects and lists of projects you can contribue to.
 - [Kantoniko](https://github.com/kantoniko/): The corner of Ladino on the Internet. You can contribute voice recordings, words and sentences in Ladino, and translations.
 - [LanguageTool](https://github.com/languagetool-org/languagetool): [LanguageTool](https://community.languagetool.org/) is an Open Source proofreading tool.
 - [LaTeX Gboard Dictionary](https://github.com/DenverCoder1/LaTeX-Gboard-Dictionary/issues/5): ⌨ Add shortcuts to a Gboard dictionary to allow Unicode to be typed with simple shortcuts on Android ⚡.
+- [Local Writing Studio](https://github.com/FUNDSEARCHPRO/local-writing-studio/blob/main/CONTRIBUTING.md): Review Spanish translations, clarify writing instructions or report accessibility problems. Follow the browser editing guide to propose a change.
 - [Open Drinks](https://github.com/alfg/opendrinks): Submit drink recipes.
 - [Open Source Practice and Resources](https://github.com/Ashish-khanagwal/Open-source-practice-and-resources): Make your first pull request with beginner friendly project, just add relevant resources which you find beneficial and adding values to your learning journey💪.
 - [Oppia](https://github.com/oppia/oppia/wiki/Teaching-with-Oppia): [Oppia](https://www.oppia.org) is an online learning tool that enables anyone to easily create and share interactive activities.
